@@ -2245,7 +2245,7 @@ class FormalLanguages_13_03(Slide):
         # =====================================================================
         s33_text = Text(
             "Научимся строить саму таблицу по грамматике.",
-            font_size=1,
+            font_size=16,
             color=BLUE_C
         )
         s33_text.next_to(s32_text, DOWN, buff=0.22, aligned_edge=LEFT)
