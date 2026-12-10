@@ -3,7 +3,7 @@ from manim_slides import Slide
 import numpy as np
 
 
-class FormalLanguages_13_04b(Slide):
+class FormalLanguages_13_04(Slide):
     def construct(self):
         # =====================================================================
         # ГЛОБАЛЬНАЯ НАСТРОЙКА ТЕКСТА (ровный кернинг и точная базовая линия)
@@ -1945,5 +1945,5 @@ class FormalLanguages_13_04b(Slide):
         self.next_slide()
 
 if __name__ == "__main__":
-    scene = FormalLanguages_13_04b()
+    scene = FormalLanguages_13_04()
     scene.render()
